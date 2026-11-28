@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**HimanshuVerma56/HimanshuVerma56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋, I'm Himanshu Verma
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Python & Django Developer
+
+🌱 Currently Learning Full Stack Web Development
+
+🛠️ Skills: HTML, CSS, Bootstrap, JavaScript, Python, Django, MySQL
+
+🚀 Building Projects and Improving My Coding Skills
+
+📌 Interested in Web Development, Programming & Technology
+
+📫 GitHub: [@HimanshuVerma56](https://github.com/HimanshuVerma56)
+
+⭐ Thanks for visiting my profile!
